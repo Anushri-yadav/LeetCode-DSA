@@ -7,6 +7,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0312-burst-balloons](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
@@ -36,6 +37,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0047-permutations-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0354-russian-doll-envelopes](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 ## Longest Increasing Subsequence
@@ -92,6 +94,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0052-n-queens-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0052-n-queens-ii/) | Hard |
 | [0095-unique-binary-search-trees-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
