@@ -15,6 +15,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
+| [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -103,6 +104,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +113,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -121,4 +124,12 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | ------- | ------- |
 | [0051-n-queens](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
 | [0052-n-queens-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0052-n-queens-ii/) | Hard |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 <!---LeetCode Topics End-->
