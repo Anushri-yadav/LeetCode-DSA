@@ -6,6 +6,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0046-permutations](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
@@ -49,6 +50,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0036-valid-sudoku](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +115,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Prefix Sum
