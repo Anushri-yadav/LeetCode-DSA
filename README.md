@@ -11,6 +11,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0046-permutations](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0051-n-queens/) | Hard |
+| [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0312-burst-balloons](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -108,6 +109,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
+| [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
@@ -122,6 +124,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
+| [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Prefix Sum
@@ -137,6 +140,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -151,6 +155,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
