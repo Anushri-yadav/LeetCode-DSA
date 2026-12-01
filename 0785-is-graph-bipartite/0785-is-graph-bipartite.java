@@ -3,10 +3,9 @@ class Solution {
       HashMap<Integer,Character> map=new HashMap<>();
         Queue<Integer> q=new LinkedList<>();
         for(int i=0;i<graph.length;i++){
-        for(int j=0;j<graph[i].length;j++){
-        if(!map.containsKey(graph[i][j])){
-        q.add(graph[i][j]);
-        map.put(graph[i][j],'R');
+        if(!map.containsKey(i)){
+        q.add(i);
+        map.put(i,'R');
         while(q.size()!=0){
             int data=q.remove();
             for(int ele : graph[data]){
@@ -18,7 +17,6 @@ class Solution {
                 }
                 else if(map.get(ele)==ch) return false;
             }
-        }
         }
         }
         }
