@@ -19,6 +19,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -133,6 +134,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0542-01-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Prefix Sum
@@ -154,6 +156,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
