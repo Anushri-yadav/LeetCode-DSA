@@ -120,6 +120,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -159,6 +160,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -175,12 +177,14 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
+| [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
