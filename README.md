@@ -21,6 +21,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
@@ -196,6 +197,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Coloring
 | Problem Name | Difficulty |
@@ -227,12 +229,15 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 <!---LeetCode Topics End-->
