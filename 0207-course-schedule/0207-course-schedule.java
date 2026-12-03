@@ -1,0 +1,35 @@
+class Solution {
+    public boolean canFinish(int n, int[][] pre) {
+      ArrayList<ArrayList<Integer>> adj=new ArrayList<>();
+    for(int i=0;i<n;i++){
+        adj.add(new ArrayList<>());
+    } 
+    int a[]=new int[n];
+    for(int i=0;i<pre.length;i++){
+        adj.get(pre[i][1]).add(pre[i][0]);
+        a[pre[i][0]]++;
+    }
+    Queue<Integer> q=new LinkedList<>();
+    int count=0;
+    for(int i=0;i<n;i++){
+      if(a[i]==0){
+          q.add(i);
+          count++;
+      }
+    }
+    while(q.size()!=0){
+        int x=q.remove();
+        for(int ele :adj.get(x)){
+           if(a[ele]!=0){
+            a[ele]--;
+            if(a[ele]==0){
+                q.add(ele);
+                 count++;
+            }
+           } 
+        }
+    }
+    if(count==n) return true;
+    return false;
+    }
+}
