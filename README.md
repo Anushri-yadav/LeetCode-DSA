@@ -45,6 +45,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0354-russian-doll-envelopes](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0542-01-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
@@ -124,6 +125,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
@@ -168,6 +170,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
@@ -201,6 +204,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -235,12 +239,14 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
