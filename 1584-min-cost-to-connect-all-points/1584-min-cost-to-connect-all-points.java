@@ -30,6 +30,7 @@ class Solution {
         while(pq.size()!=0){
             if(check(vis)) break;
             pair x=pq.remove();
+            if(vis[x.ver]) continue;
             for(pair ele :adj.get(x.ver)){
                 if(!vis[ele.ver]) pq.add(new pair(ele.ver,ele.edge));
             }
