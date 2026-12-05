@@ -70,6 +70,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,6 +185,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -273,4 +275,8 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
