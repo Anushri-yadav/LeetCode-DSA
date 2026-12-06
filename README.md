@@ -15,6 +15,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0312-burst-balloons](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0312-burst-balloons/) | Hard |
 | [0354-russian-doll-envelopes](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0354-russian-doll-envelopes/) | Hard |
 | [0542-01-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
+| [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
@@ -125,6 +126,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0210-course-schedule-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0210-course-schedule-ii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -146,6 +148,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0037-sudoku-solver](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
+| [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -170,6 +173,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0210-course-schedule-ii](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0210-course-schedule-ii/) | Medium |
 | [0542-01-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
@@ -195,6 +199,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0547-number-of-provinces/) | Medium |
+| [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
