@@ -24,6 +24,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -133,6 +134,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0802-find-eventual-safe-states](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0841-keys-and-rooms/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -152,6 +154,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
@@ -182,6 +185,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0994-rotting-oranges](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -202,6 +206,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0695-max-area-of-island](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0695-max-area-of-island/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0785-is-graph-bipartite/) | Medium |
 | [1020-number-of-enclaves](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1020-number-of-enclaves/) | Medium |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
