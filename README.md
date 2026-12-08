@@ -27,6 +27,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Binary Search
@@ -161,6 +162,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
