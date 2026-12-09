@@ -291,4 +291,8 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
