@@ -294,5 +294,6 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1321-restaurant-growth](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1321-restaurant-growth/) | Medium |
 | [1757-recyclable-and-low-fat-products](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
