@@ -27,6 +27,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [1559-detect-cycles-in-2d-grid](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2906-construct-product-matrix](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/2906-construct-product-matrix/) | Medium |
@@ -73,6 +74,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -83,6 +85,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0647-palindromic-substrings](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
