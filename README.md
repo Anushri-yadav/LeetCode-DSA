@@ -94,6 +94,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0096-unique-binary-search-trees](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0096-unique-binary-search-trees/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
