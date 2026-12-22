@@ -6,6 +6,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0036-valid-sudoku](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0037-sudoku-solver/) | Hard |
 | [0046-permutations](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0046-permutations/) | Medium |
@@ -85,6 +86,7 @@ My solutions to LeetCode problems in Java, covering DSA concepts, problem-solvin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0647-palindromic-substrings](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anushri-yadav/LeetCode-DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Manacher
